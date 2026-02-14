@@ -1,9 +1,16 @@
 
 export enum AppStage {
-  QUESTION = 'QUESTION',
+  START = 'START',
+  QUESTIONS = 'QUESTIONS',
   ENVELOPE = 'ENVELOPE',
   REVEAL = 'REVEAL',
   AFFIRMATION = 'AFFIRMATION'
+}
+
+export interface UserAnswers {
+  gender: string;
+  hair: string;
+  preference: string;
 }
 
 export interface Quote {
